@@ -1,1 +1,9 @@
-Welcome to the Structure-and-Algorithm wiki!
+算法目录：
+
+1. 冒泡排序
+2. 插入排序
+3. 选择排序
+4. 希尔排序
+5. 归并排序
+6. 快速排序
+7. 堆排序
